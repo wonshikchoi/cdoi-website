@@ -18,7 +18,9 @@ html { scroll-behavior: smooth; }
 body {
   background: var(--paper);
   color: var(--ink);
-  font-family: 'Inter Tight', sans-serif;
+  font-family: 'Lora', serif;
+  /* keep year, volume and page numbers at a uniform height */
+  font-variant-numeric: lining-nums;
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -51,7 +53,7 @@ nav.site-nav {
   color: #f5f2ec;
 }
 .nav-logo {
-  font-family: 'Fraunces', serif;
+  font-family: 'Playfair Display', serif;
   font-weight: 500;
   font-size: 1.1rem;
   letter-spacing: -0.02em;
@@ -63,7 +65,7 @@ nav.site-nav {
   display: flex;
   gap: 2.5rem;
   list-style: none;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Lora', serif;
   font-size: 0.72rem;
   text-transform: uppercase;
   letter-spacing: 0.15em;
@@ -92,7 +94,7 @@ nav.site-nav {
   border-top: 1px solid var(--line);
 }
 .section-label {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Lora', serif;
   font-size: 0.72rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -121,7 +123,7 @@ nav.site-nav {
   border-bottom: 1px solid var(--line);
 }
 .page-header-meta {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Lora', serif;
   font-size: 0.72rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -137,7 +139,7 @@ nav.site-nav {
   background: var(--ink);
 }
 .page-title {
-  font-family: 'Fraunces', serif;
+  font-family: 'Playfair Display', serif;
   font-size: clamp(3rem, 7vw, 6rem);
   font-weight: 300;
   line-height: 0.98;
@@ -161,7 +163,7 @@ footer {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr;
   gap: 3rem;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: 'Lora', serif;
   font-size: 0.78rem;
   letter-spacing: 0.05em;
   color: var(--muted);
