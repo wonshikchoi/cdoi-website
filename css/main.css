@@ -140,7 +140,7 @@ nav.site-nav {
 }
 .page-title {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(3rem, 7vw, 6rem);
+  font-size: clamp(2.6rem, 6.2vw, 5.25rem);
   font-weight: 300;
   line-height: 0.98;
   letter-spacing: -0.035em;
